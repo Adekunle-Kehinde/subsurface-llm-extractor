@@ -1,0 +1,11 @@
+BOREHOLE / DRILLING LOG - BH-04
+Site: Ikorodu Sector B, Lagos State
+Date: 2026-03-14
+
+0.0 - 4.5 m: Dark brown silty topsoil, soft, dry.
+4.5 - 18.0 m: Variegated lateritic clay, firm to stiff.
+18.0 - 31.5 m: Medium-to-coarse quartz sand, unconsolidated; minor water seepage noted around 24.0 m.
+31.5 - 42.0 m: Grey shale with thin siltstone streaks.
+
+Total drilled depth: 42.0 m.
+Notes: Slight hole caving observed in sand zone between 22 m and 27 m; casing installed before continuing.
